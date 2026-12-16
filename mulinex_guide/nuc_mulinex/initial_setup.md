@@ -11,7 +11,7 @@
    ./docker/build.bash
    ```
 3. Disable the password on startup.
-4. Please, fucking use `cp` instead of `123456` as password, since I do not fucking want to type SIX letters.
+4. Choose the password and do not write it in the repository.
 5. Enable auto-startup on power on in the bios (a guide is available [here](https://letmegooglethat.com/?q=automatic+turn+on+nuc+power) or [here](https://www.asus.com/support/faq/1052162/)).
 6. In the wired settings menu, you can add a new set of IP addresses and netmasks (no gateway) to the same wired connection. This will allow you to concurrently connect the NUC to the personal pc, the Raspberry, and the lidar (or whatever).\
 Usually, the personal pc and the raspberry have addresses like `100.100.100.103` and `100.100.100.3`, respectively. The lidar should be `192.168.11.12`. The netmask for all of them is `255.255.255.0`.

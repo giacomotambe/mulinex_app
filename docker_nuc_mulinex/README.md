@@ -43,7 +43,7 @@ Connect to the Raspberry with
 ```shell
 ssh mulsbc@100.100.100.3
 ```
-The password is `123456`.
+Ask the lab for the password.
 
 The Raspberry will print a message confirming if chrony is synchronized or not. If it is not synchronized, run on the **NUC** and **outside** of the **container**
 ```shell

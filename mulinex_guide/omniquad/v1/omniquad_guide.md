@@ -6,14 +6,14 @@
 
    <img src="img/bearskin_2.jpg" alt="Bearskin configuration" width="300"/>
 2. Turn on the four switches on the robot
-3. Connect to the WiFi network `MulsbcWifi` (Password: `1234567890`)
+3. Connect to the WiFi network `MulsbcWifi` (ask the lab for the password)
 4. Open a terminal and run:
    ```bash
    ssh mulsbc@192.168.10.1
    ```
-   Write the password `123456789` when prompted.
+   Write the robot password when prompted.
    ```bash
-   ssh mulsbc@192.168.10.1 #(Password 123456)
+   ssh mulsbc@192.168.10.1
    sudo su
    cd mulinex_ws
    source /opt/ros/humble/setup.bash

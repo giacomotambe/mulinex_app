@@ -205,7 +205,7 @@ WiFi credentials:
 
 ```text
 SSID: Mulinex_X
-Password: 1234567890
+Password: ask the lab
 ```
 
 where `X = 2` for this robot version.
@@ -225,11 +225,7 @@ where `X` depends on the robot version.
 
 ### 3.6 SSH Login
 
-When prompted, enter the robot password:
-
-```text
-123456
-```
+When prompted, enter the robot password (ask the lab).
 
 Once logged in, the robot startup helper script will begin the initialization procedure automatically.
 
